@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Valyria Parfums · Perfumes originales</title>
+  <meta name="description" content="Valyria Parfums: perfumes 100% originales de diseñador y árabes para caballero, dama y unisex. Paga con Binance, Zelle, Bs o divisas. Pide por WhatsApp.">
+  <meta name="theme-color" content="#0e0d0c">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Valyria Parfums · Perfumes originales">
+  <meta property="og:description" content="Perfumes 100% originales. Binance, Zelle, Bs o divisas. Pide por WhatsApp.">
+  <meta property="og:image" content="assets/img/logo.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261108k">
+</head>
+<body>
+  <a class="skip" href="#catalogo">Saltar al catálogo</a>
+
+  <!-- Barra de anuncios -->
+  <div class="announce" role="region" aria-label="Anuncios">
+    <div class="announce__track" id="announce">
+      <span>Perfumes <strong>100% originales</strong></span>
+      <span>Paga con <strong>Binance, Zelle, Bs</strong> o <strong>divisas</strong></span>
+      <span>Haz tu pedido directo por <strong>WhatsApp</strong></span>
+      <span>Aparta ya los perfumes <strong>por llegar</strong></span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__bar container">
+      <button class="icon-btn header__menu" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <button class="icon-btn header__search" id="searchBtn" aria-label="Buscar perfume">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <a class="brand" href="#inicio" aria-label="Valyria Parfums, inicio">
+        <img src="assets/img/logo.png" alt="" width="52" height="52">
+        <span class="brand__text"><span class="brand__name">Valyria</span><span class="brand__sub">Parfums</span></span>
+      </a>
+      <div class="header__actions">
+        <a class="icon-btn header__social" data-social="instagram" href="#" target="_blank" rel="noopener" aria-label="Síguenos en Instagram" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></a>
+        <a class="icon-btn header__social" data-social="tiktok" href="#" target="_blank" rel="noopener" aria-label="Síguenos en TikTok" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5v11a4 4 0 1 1-4-4"/><path d="M14.5 3.5c.5 2.7 2.4 4.6 5 4.9"/></svg></a>
+        <a class="icon-btn" id="waHeader" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.3l1.3-4A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.9 2.4 5.3 5.4 5.8l1-1.2-1.8-.9-.8.8a4.2 4.2 0 0 1-2.4-2.4l.8-.8-.9-1.8-1.3.5Z"/></svg>
+        </a>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Principal">
+      <ul class="container nav__list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo" data-filter-link="all">Catálogo</a></li>
+        <li><a href="#perfume-ideal">Mi perfume ideal</a></li>
+        <li><a href="#catalogo" data-filter-link="H">Caballeros</a></li>
+        <li><a href="#catalogo" data-filter-link="M">Damas</a></li>
+        <li><a href="#catalogo" data-filter-link="U">Unisex</a></li>
+        <li><a href="#catalogo" data-filter-link="arabe">Árabes</a></li>
+        <li><a href="#por-llegar">Por llegar</a></li>
+        <li><a href="#como-comprar">Cómo comprar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-nav" id="mobileNav" hidden>
+    <div class="mobile-nav__panel">
+      <div class="mobile-nav__head">
+        <span class="eyebrow">Menú</span>
+        <button class="icon-btn" data-close-mobile aria-label="Cerrar menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <ul>
+        <li><a href="#inicio" data-close-mobile>Inicio</a></li>
+        <li><a href="#catalogo" data-filter-link="all" data-close-mobile>Catálogo completo</a></li>
+        <li><a href="#perfume-ideal" data-close-mobile>Mi perfume ideal</a></li>
+        <li><a href="#catalogo" data-filter-link="H" data-close-mobile>Caballeros</a></li>
+        <li><a href="#catalogo" data-filter-link="M" data-close-mobile>Damas</a></li>
+        <li><a href="#catalogo" data-filter-link="U" data-close-mobile>Unisex</a></li>
+        <li><a href="#catalogo" data-filter-link="arabe" data-close-mobile>Perfumes árabes</a></li>
+        <li><a href="#catalogo" data-filter-link="extras" data-close-mobile>Sets y body mist</a></li>
+        <li><a href="#por-llegar" data-close-mobile>Por llegar</a></li>
+        <li><a href="#como-comprar" data-close-mobile>Cómo comprar y pagar</a></li>
+      </ul>
+      <div class="social social--menu" data-social-row hidden>
+        <a data-social="instagram" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+        <a data-social="tiktok" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5v11a4 4 0 1 1-4-4"/><path d="M14.5 3.5c.5 2.7 2.4 4.6 5 4.9"/></svg><span>TikTok</span></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">Perfumes 100% originales</p>
+          <h1>Fragancias que <em>dejan huella</em></h1>
+          <p class="hero__lead"><span class="hero__brands">Lattafa, Armaf, Afnan, Rasasi, Antonio Banderas, Ariana Grande, Valentino y muchas más. </span>Paga con Binance, Zelle, Bs o en divisas.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--gold" href="#catalogo" data-filter-link="all">Comprar ahora</a>
+            <a class="btn btn--ghost" href="#como-comprar">Métodos de pago</a>
+          </div>
+          <a class="hero__quiz" href="#perfume-ideal">¿No sabes cuál elegir? <strong>Descubre tu perfume ideal</strong> <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero__art" id="heroArt"></div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="perks" aria-label="Beneficios">
+      <div class="container perks__grid">
+        <div class="perk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+          <div><strong>100% originales</strong><span>Perfumes originales garantizados</span></div>
+        </div>
+        <div class="perk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.3l1.3-4A8.4 8.4 0 1 1 20 11.6Z"/></svg>
+          <div><strong>Pedido por WhatsApp</strong><span>Arma tu carrito y envíalo en un toque</span></div>
+        </div>
+        <div class="perk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11v9H4zM15 10h3l2 3v3h-5"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="17.5" cy="17.5" r="1.5"/></svg>
+          <div><strong>Aparta lo que viene</strong><span>Reserva los perfumes por llegar</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section class="section" id="catalogo" aria-labelledby="shopTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Tienda</p>
+          <h2 id="shopTitle">Catálogo</h2>
+          <p class="section__sub">Perfumes 100% originales. Precios de referencia (REF) en dólares.</p>
+        </div>
+
+        <div class="toolbar">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="q" type="search" placeholder="Busca por perfume o marca…" autocomplete="off" aria-label="Buscar perfume o marca">
+          </label>
+          <div class="chips" role="group" aria-label="Filtrar por tipo">
+            <button class="chip is-active" data-gender="all">Todos</button>
+            <button class="chip" data-gender="H">Caballero</button>
+            <button class="chip" data-gender="M">Dama</button>
+            <button class="chip" data-gender="U">Unisex</button>
+            <button class="chip" data-gender="arabe">Árabes</button>
+            <button class="chip" data-gender="extras">Sets &amp; body mist</button>
+          </div>
+          <div class="selects">
+            <label class="select">
+              <span>Marca</span>
+              <select id="brand"><option value="">Todas</option></select>
+            </label>
+            <label class="select">
+              <span>Ordenar</span>
+              <select id="sort">
+                <option value="featured">Destacados</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+                <option value="az">Nombre: A–Z</option>
+              </select>
+            </label>
+            <div class="paytoggle" role="group" aria-label="Mostrar precio para">
+              <button class="is-active" data-pay="div">Divisas</button>
+              <button data-pay="bcv">Bs</button>
+            </div>
+          </div>
+        </div>
+        <div class="grid" id="grid"></div>
+        <div class="empty" id="empty" hidden>
+          <p>No encontramos perfumes con esos filtros.</p>
+          <button class="btn btn--outline" id="resetFilters">Limpiar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Test: Mi perfume ideal -->
+    <section class="section quiz-band" id="perfume-ideal" aria-labelledby="quizTitle">
+      <div class="quiz-band__glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Test de 1 minuto</p>
+          <h2 id="quizTitle">Mi perfume ideal</h2>
+          <p class="section__sub">Responde 7 preguntas rápidas y te recomendamos el perfume que mejor va con tu gusto.</p>
+        </div>
+        <div class="quiz" id="quiz" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Por llegar -->
+    <section class="section section--alt" id="por-llegar" aria-labelledby="soonTitle">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">Próximamente</p>
+            <h2 id="soonTitle">Por llegar · apártalo ya</h2>
+          </div>
+          <div class="rail-ctrl">
+            <button class="icon-btn icon-btn--outline" data-rail="soonRail" data-dir="-1" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+            <button class="icon-btn icon-btn--outline" data-rail="soonRail" data-dir="1" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="rail" id="soonRail"></div>
+      </div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="section" aria-labelledby="catTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Explora</p>
+          <h2 id="catTitle">Compra por categoría</h2>
+        </div>
+        <div class="cats" id="cats"></div>
+      </div>
+    </section>
+
+    <!-- Marcas -->
+    <section class="brands" aria-label="Marcas">
+      <div class="brands__track" id="brandsTrack"></div>
+    </section>
+
+    <!-- Cómo comprar y pagar -->
+    <section class="section section--alt" id="como-comprar" aria-labelledby="howTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Fácil y rápido</p>
+          <h2 id="howTitle">Cómo comprar</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="steps__n">01</span>
+            <h3>Elige tus perfumes</h3>
+            <p>Filtra por caballero, dama, unisex o árabes y agrega al carrito los que estén disponibles.</p>
+          </li>
+          <li>
+            <span class="steps__n">02</span>
+            <h3>Escoge cómo pagas</h3>
+            <p>Con <strong>Binance, Zelle o efectivo</strong> pagas el precio en divisas. Con <strong>Bs</strong> pagas el precio BCV en bolívares, a la tasa del día.</p>
+          </li>
+          <li>
+            <span class="steps__n">03</span>
+            <h3>Envía tu pedido</h3>
+            <p>Tu carrito se envía por WhatsApp con el detalle, el total y el método de pago. Te confirmamos y coordinamos la entrega.</p>
+          </li>
+        </ol>
+
+        <div class="paymethods" aria-labelledby="payTitle">
+          <h3 id="payTitle">Métodos de pago</h3>
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 3 3-3 3-3-3 3-3ZM6 9l3 3-3 3-3-3 3-3ZM18 9l3 3-3 3-3-3 3-3ZM12 15l3 3-3 3-3-3 3-3ZM12 10.5 13.5 12 12 13.5 10.5 12 12 10.5Z"/></svg>
+              <strong>Binance</strong><span>USDT · precio en divisas</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>
+              <strong>Zelle</strong><span>Transferencia en USD · precio en divisas</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>
+              <strong>Bs</strong><span>Bolívares · precio BCV a la tasa del día</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9.5v5M18 9.5v5"/></svg>
+              <strong>Divisas</strong><span>Dólares en efectivo · precio en divisas</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/img/logo.png" alt="Valyria Parfums" width="96" height="96" loading="lazy">
+        <p>Perfumes 100% originales de diseñador y árabes para caballero, dama y unisex.</p>
+        <div class="social" data-social-row hidden>
+          <a data-social="instagram" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+          <a data-social="tiktok" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5v11a4 4 0 1 1-4-4"/><path d="M14.5 3.5c.5 2.7 2.4 4.6 5 4.9"/></svg><span>TikTok</span></a>
+        </div>
+      </div>
+      <div>
+        <h4>Tienda</h4>
+        <ul>
+          <li><a href="#catalogo" data-filter-link="H">Caballeros</a></li>
+          <li><a href="#catalogo" data-filter-link="M">Damas</a></li>
+          <li><a href="#catalogo" data-filter-link="U">Unisex</a></li>
+          <li><a href="#catalogo" data-filter-link="arabe">Árabes</a></li>
+          <li><a href="#por-llegar">Por llegar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ayuda</h4>
+        <ul>
+          <li><a href="#como-comprar">Cómo comprar</a></li>
+          <li><a href="#" data-wa-link>WhatsApp: +58 424-421-7186</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pagos</h4>
+        <p>Binance · Zelle · Bs · Divisas en efectivo</p>
+        <p class="footer__muted">Precios en REF ($). Bs a la tasa BCV del día.</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> Valyria Parfums</span>
+      <span>Perfumes 100% originales</span>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="wa-float" href="#" data-wa-link target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg>
+  </a>
+
+  <!-- Modal de producto -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="icon-btn modal__close" data-close-modal aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="modal__media"><img id="mImg" alt=""><span class="badge" id="mBadge" hidden></span></div>
+      <div class="modal__body">
+        <p class="eyebrow" id="mBrand"></p>
+        <h3 id="mTitle"></h3>
+        <p class="modal__meta" id="mMeta"></p>
+        <div class="prices prices--lg" id="mPrices"></div>
+        <p class="modal__note" id="mNote"></p>
+        <div class="qty-row" id="mQtyRow">
+          <div class="qty" aria-label="Cantidad">
+            <button data-mqty="-1" aria-label="Menos">−</button>
+            <span id="mQty">1</span>
+            <button data-mqty="1" aria-label="Más">+</button>
+          </div>
+          <button class="btn btn--light btn--block" id="mAdd">Agregar al carrito</button>
+        </div>
+        <a class="btn btn--wa btn--block" id="mWa" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrito -->
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer__backdrop" data-close-drawer></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="drawer__head">
+        <h3 id="cartTitle">Tu carrito</h3>
+        <button class="icon-btn" data-close-drawer aria-label="Cerrar carrito"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="drawer__items" id="cartItems"></div>
+      <div class="drawer__foot" id="cartFoot">
+        <fieldset class="pay">
+          <legend>¿Cómo vas a pagar?</legend>
+          <label><input type="radio" name="pay" value="zelle" checked> <span>Zelle</span> <strong data-tot="div">$0</strong></label>
+          <label><input type="radio" name="pay" value="binance"> <span>Binance</span> <strong data-tot="div">$0</strong></label>
+          <label><input type="radio" name="pay" value="efectivo"> <span>Divisas en efectivo</span> <strong data-tot="div">$0</strong></label>
+          <label><input type="radio" name="pay" value="bs"> <span>Bs <small>tasa BCV</small></span> <strong data-tot="bcv">$0</strong></label>
+        </fieldset>
+        <label class="field"><span>Tu nombre</span><input id="cName" type="text" autocomplete="name" placeholder="Opcional"></label>
+        <label class="field"><span>Ciudad / zona de entrega</span><input id="cCity" type="text" autocomplete="address-level2" placeholder="Opcional"></label>
+        <a class="btn btn--wa btn--block" id="checkout" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Z"/></svg>
+          Enviar pedido por WhatsApp
+        </a>
+        <p class="drawer__fine">El pago en Bs se calcula a la tasa BCV del día.</p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Perfumes, precios y estados: salen del panel (/admin) -->
+  <script src="/api/catalogo"></script>
+  <script src="assets/js/app.js?v=20261108k"></script>
+</body>
+</html>
