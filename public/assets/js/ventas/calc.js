@@ -30,6 +30,20 @@ const C={
   let due=0;for(let i=0;i<n;i++)if(C.add(first,i*every)<today)due++;
   return{T,pays,f,paid:f*T.usd,bal,balBcv:bal/T.usd*T.bcv,over,n,k,next,late,done,overdue:done?0:Math.max(0,(due/n-f)*T.usd),nextF:done?0:(k+1)/n-f,profit:T.usd-T.cost}},
  stock:(p,sold)=>p.qty+Object.values(p.moves||{}).reduce((a,m)=>a+(m.void?0:m.q),0)-(sold||0),
+ // Un producto puede venir de varios lotes, cada uno con su costo. Lo que no dice lote es del lote con que se creó.
+ base:p=>p.lot||'dic',
+ lots(p,sold,order){ // sold: {lote: unidades vendidas}; order: lotes del más viejo al más nuevo
+  const L={},b=C.base(p),g=k=>L[k]??={bought:0,cost:0,left:0};
+  const add=(k,q,c)=>{const l=g(k);l.bought+=q;l.cost+=q*(c||0);l.left+=q};add(b,p.qty||0,p.cost);
+  for(const m of Object.values(p.moves||{}))if(!m.void){if(m.k==='out')g(m.lot||b).left+=m.q;else add(m.lot||b,m.q,m.cost??p.cost)}
+  for(const k in sold||{})g(k).left-=sold[k];
+  const ks=order.filter(k=>L[k]).concat(Object.keys(L).filter(k=>!order.includes(k)));
+  for(const k of ks)L[k].unit=L[k].bought>0?L[k].cost/L[k].bought:p.cost||0;
+  // Si a un lote le faltan unidades (se borró una entrada, por ejemplo), salen de los otros.
+  for(const k of ks)for(const o of ks)if(L[k].left<0&&L[o].left>0){const n=Math.min(-L[k].left,L[o].left);L[k].left+=n;L[o].left-=n}
+  return ks.map(k=>({lot:k,...L[k]}))},
+ // Reparte n unidades empezando por el lote más viejo
+ take(lots,n){const r=[];for(const l of lots){const q=Math.min(n,Math.max(0,l.left));if(q){r.push({lot:l.lot,qty:q,cost:C.r2(l.unit*100)/100});n-=q}}return r},
  units:p=>p.qty+Object.values(p.moves||{}).reduce((a,m)=>a+(m.void||m.q<0&&m.k!=='fix'?0:m.q),0),
 };
 if(typeof module!=='undefined')module.exports=C;

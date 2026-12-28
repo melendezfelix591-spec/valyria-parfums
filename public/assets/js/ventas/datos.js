@@ -21,6 +21,7 @@ const Datos=(()=>{
  return{
   iniciar:revisar,
   importar:async data=>{await pedir({op:'import',data});await leer()},
+  agregar:async data=>{const{ventas}=await pedir({op:'add',data});await leer();return ventas},
   doc:p=>({set:d=>guardar('set',p,d),update:d=>guardar('update',p,d),onSnapshot:oir(p)}),
   collection:p=>({onSnapshot:oir(p)}),
   descargar({filename,data}){const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)}}

@@ -64,6 +64,20 @@ export async function updateDoc(path: string, patch: Json): Promise<Doc | null> 
   throw new Error('demasiados cambios a la vez');
 }
 
+/** Agrega datos de un archivo a lo ya guardado. Repetirlo no duplica nada. Devuelve cuántas ventas eran nuevas */
+export async function addAll(docs: Record<string, Json>): Promise<number> {
+  for (const path of ['settings/main', 'catalog/main']) {
+    if (docs[path] && !(await updateDoc(path, docs[path]))) await createDoc(path, docs[path]);
+  }
+  const old = new Set((await sql<{ path: string }>(`SELECT path FROM ventas_docs WHERE path LIKE 'sales/%'`)).map(r => r.path));
+  // En orden de fecha, para que la numeración siga el orden en que se vendió
+  const sales = Object.entries(docs)
+    .filter(([p]) => p.startsWith('sales/') && !old.has(p))
+    .sort((a, b) => String(a[1].date).localeCompare(String(b[1].date)));
+  for (const [path, data] of sales) await createDoc(path, data);
+  return sales.length;
+}
+
 /** Carga inicial desde un archivo. Solo funciona con todo vacío, para no pisar ventas ya guardadas */
 export async function importAll(docs: Record<string, Json>): Promise<boolean> {
   const rows = await sql(
