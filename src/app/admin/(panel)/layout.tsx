@@ -19,6 +19,8 @@ export default async function PanelLayout({ children }: { children: React.ReactN
           <nav className="atop__nav">
             <Link href="/admin"><Icon name="grid" /><span>Perfumes</span></Link>
             <Link href="/admin/nuevo"><Icon name="plus" /><span>Agregar</span></Link>
+            {/* Página aparte (no usa este diseño), por eso es un enlace normal */}
+            <a href="/admin/ventas"><Icon name="bag" /><span>Ventas</span></a>
             <Link href="/admin/visitas" className="atop__visits" aria-label={live ? `Visitas: ${live} en la tienda ahora` : 'Visitas'}><Icon name="pulse" /><span>Visitas</span>{live > 0 && <b className="atop__live">{live}</b>}</Link>
             <Link href="/admin/ajustes"><Icon name="settings" /><span>Ajustes</span></Link>
             <a href="/" target="_blank" rel="noopener"><Icon name="store" /><span>Ver tienda</span></a>
